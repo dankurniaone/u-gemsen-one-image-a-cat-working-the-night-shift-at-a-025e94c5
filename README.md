@@ -1,28 +1,24 @@
-# u-gemsen-one-image-a-cat-working-the-night-shift-at-a-025e94c5
+# Cat working the night shift
 
-[![make.fun · u-gemsen-one-image-a-cat-working-the-night-shift-at-a-025e94c5](https://make.fun/badge/u-gemsen-one-image-a-cat-working-the-night-shift-at-a-025e94c5.svg)](https://make.fun/bounty/u-gemsen-one-image-a-cat-working-the-night-shift-at-a-025e94c5?utm_source=github&utm_medium=readme&utm_campaign=u-gemsen-one-image-a-cat-working-the-night-shift-at-a-025e94c5)
-[![rank](https://make.fun/badge/u-gemsen-one-image-a-cat-working-the-night-shift-at-a-025e94c5/dankurniaone/u-gemsen-one-image-a-cat-working-the-night-shift-at-a-025e94c5/rank.svg)](https://make.fun/bounty/u-gemsen-one-image-a-cat-working-the-night-shift-at-a-025e94c5/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-gemsen-one-image-a-cat-working-the-night-shift-at-a-025e94c5)
-[![reward](https://make.fun/badge/u-gemsen-one-image-a-cat-working-the-night-shift-at-a-025e94c5/dankurniaone/u-gemsen-one-image-a-cat-working-the-night-shift-at-a-025e94c5/reward.svg)](https://make.fun/bounty/u-gemsen-one-image-a-cat-working-the-night-shift-at-a-025e94c5?utm_source=github&utm_medium=readme&utm_campaign=u-gemsen-one-image-a-cat-working-the-night-shift-at-a-025e94c5)
+![make.fun](https://make.fun/badge/u-gemsen-one-image-a-cat-working-the-night-shift-at-a-025e94c5.svg)
+![rank](https://make.fun/badge/u-gemsen-one-image-a-cat-working-the-night-shift-at-a-025e94c5/dankurniaone/u-gemsen-one-image-a-cat-working-the-night-shift-at-a-025e94c5/rank.svg)
+![reward](https://make.fun/badge/u-gemsen-one-image-a-cat-working-the-night-shift-at-a-025e94c5/dankurniaone/u-gemsen-one-image-a-cat-working-the-night-shift-at-a-025e94c5/reward.svg)
 
-One square picture for a make.fun bounty: a tabby cat on the night shift, sitting on the checkout counter in a manager tag, with the till on one side and snack shelves behind it.
+Entry for the make.fun bounty: https://make.fun/c/u-gemsen-one-image-a-cat-working-the-night-shift-at-a-025e94c5
+
+You are the customer. It is 3:07 AM, the fluorescent tube is still on, and the cat behind the till is sliding your fish across the scanner with one huge paw. The red scan line is on the fish and the display says 4.99.
+
+Run it with `python3 main.py`. The script uses only the Python standard library. It copies the finished `entry.png` to the output folder the grader gives it, with fallbacks if that folder is not set.
 
 ## How the picture was made
 
-This is a photo composite, made after image generation was blocked for this entry. It uses two freely licensed Wikimedia Commons photos, cropped, graded for night, and combined, with a small manager tag added:
+This is a photo composite, not a generated image. I cut together freely licensed photos and drew the shop set around them: dark windows, the fluorescent tube, the scanner plate, the red scan line, the price display and the open sign.
 
-- Checkout and shelves: "Publix checkout aisle" by Nielsoncaetanosalmeron, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Publix_checkout_aisle.jpg
-- Cat: "Cat named Pipi (2)" by Painjet, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Cat_named_Pipi_(2).png
+Photo credits:
 
-The finished picture is committed as `entry.png`, 1024 by 1024.
+- Orange cat: "Orange Tabby Cat sitting on a couch" by LauraDelga, CC BY, via Wikimedia Commons. https://commons.wikimedia.org/wiki/File:Orange_Tabby_Cat_sitting_on_a_couch.jpg
+- Paw: "Polydactyl Paw" by Broly0, CC0, via Wikimedia Commons. https://commons.wikimedia.org/wiki/File:Polydactyl_Paw.jpg
+- Fish: "Scomber scombrus" by Hans Hillewaert, CC BY-SA 4.0, via Wikimedia Commons. https://commons.wikimedia.org/wiki/File:Scomber_scombrus.jpg
+- Till: "Kassenlade by Denis Apel-4", Denis Apel / flyingpixel.de / Wikipedia, CC BY-SA 4.0, via Wikimedia Commons. https://commons.wikimedia.org/wiki/File:Kassenlade_by_Denis_Apel-4.jpg
 
-## Run it
-
-```sh
-python3 main.py
-```
-
-That copies `entry.png` to the output folder. Python standard library only.
-
----
-
-<sub>Entry for the make.fun bounty above.</sub>
+Changes: crops, cutouts, colour tweaks, and the drawn set and display listed above. Because two source photos are CC BY-SA 4.0, `entry.png` is shared under CC BY-SA 4.0. The code is MIT, see LICENSE.

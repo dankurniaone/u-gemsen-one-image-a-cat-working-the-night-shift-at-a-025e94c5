@@ -1,24 +1,47 @@
+"""Cat on the night shift: copy the finished picture where the judge reads it."""
+
 import os
 import shutil
+from pathlib import Path
 
-def main():
-    # The night-shift manager, committed as entry.png beside this file.
-    # Copy it where the judge reads it, guarding each target on its own.
-    here = os.path.dirname(os.path.abspath(__file__))
-    source = os.path.join(here, "entry.png")
-    if not os.path.isfile(source):
-        return
-    targets = []
+HERE = Path(__file__).resolve().parent
+SOURCE = HERE / "entry.png"
+
+
+def destinations():
+    seen = []
     env_dir = os.environ.get("MAKEFUN_OUTPUT_DIR")
     if env_dir:
-        targets.append(env_dir)
-    targets.extend(["/output", "./output"])
-    for target in targets:
+        seen.append(Path(env_dir))
+    seen.append(Path("/output"))
+    seen.append(Path.cwd() / "output")
+    seen.append(HERE / "output")
+    unique = []
+    for path in seen:
+        if path not in unique:
+            unique.append(path)
+    return unique
+
+
+def main():
+    if not SOURCE.is_file() or SOURCE.stat().st_size == 0:
+        raise SystemExit("entry.png is missing next to main.py")
+    written = 0
+    for folder in destinations():
         try:
-            os.makedirs(target, exist_ok=True)
-            shutil.copyfile(source, os.path.join(target, "entry.png"))
+            folder.mkdir(parents=True, exist_ok=True)
+            target = folder / "entry.png"
+            if target.resolve() != SOURCE.resolve():
+                shutil.copyfile(SOURCE, target)
+            written += 1
         except OSError:
-            pass
+            continue
+    if written == 0:
+        raise SystemExit("could not write entry.png to any output folder")
+    # One clear line for the grader log; the picture itself is the entry.
+    print(f"night-shift cat: entry.png ({SOURCE.stat().st_size} bytes) "
+          f"written to {written} output folder(s)")
+
 
 if __name__ == "__main__":
     main()
