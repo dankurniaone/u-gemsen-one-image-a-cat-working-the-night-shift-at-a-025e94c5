@@ -1,10 +1,10 @@
 # Cat working the night shift
 
-![make.fun](https://make.fun/badge/u-gemsen-one-image-a-cat-working-the-night-shift-at-a-025e94c5.svg)
-![rank](https://make.fun/badge/u-gemsen-one-image-a-cat-working-the-night-shift-at-a-025e94c5/dankurniaone/u-gemsen-one-image-a-cat-working-the-night-shift-at-a-025e94c5/rank.svg)
-![reward](https://make.fun/badge/u-gemsen-one-image-a-cat-working-the-night-shift-at-a-025e94c5/dankurniaone/u-gemsen-one-image-a-cat-working-the-night-shift-at-a-025e94c5/reward.svg)
+[![make.fun](https://make.fun/badge/u-gemsen-one-image-a-cat-working-the-night-shift-at-a-025e94c5.svg)](https://make.fun/bounty/u-gemsen-one-image-a-cat-working-the-night-shift-at-a-025e94c5)
+[![rank](https://make.fun/badge/u-gemsen-one-image-a-cat-working-the-night-shift-at-a-025e94c5/dankurniaone/u-gemsen-one-image-a-cat-working-the-night-shift-at-a-025e94c5/rank.svg)](https://make.fun/bounty/u-gemsen-one-image-a-cat-working-the-night-shift-at-a-025e94c5)
+[![reward](https://make.fun/badge/u-gemsen-one-image-a-cat-working-the-night-shift-at-a-025e94c5/dankurniaone/u-gemsen-one-image-a-cat-working-the-night-shift-at-a-025e94c5/reward.svg)](https://make.fun/bounty/u-gemsen-one-image-a-cat-working-the-night-shift-at-a-025e94c5)
 
-Entry for the make.fun bounty: https://make.fun/c/u-gemsen-one-image-a-cat-working-the-night-shift-at-a-025e94c5
+Entry for the make.fun bounty: https://make.fun/bounty/u-gemsen-one-image-a-cat-working-the-night-shift-at-a-025e94c5
 
 You are the customer. It is 3:07 AM, the fluorescent tube is still on, and the cat behind the till is sliding your fish across the scanner with one huge paw. The red scan line is on the fish and the display says 4.99.
 
