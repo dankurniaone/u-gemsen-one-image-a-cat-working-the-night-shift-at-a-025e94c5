@@ -1,24 +1,17 @@
-# Cat working the night shift
+# Cat on the Night Shift
 
-[![make.fun](https://make.fun/badge/u-gemsen-one-image-a-cat-working-the-night-shift-at-a-025e94c5.svg)](https://make.fun/bounty/u-gemsen-one-image-a-cat-working-the-night-shift-at-a-025e94c5)
-[![rank](https://make.fun/badge/u-gemsen-one-image-a-cat-working-the-night-shift-at-a-025e94c5/dankurniaone/u-gemsen-one-image-a-cat-working-the-night-shift-at-a-025e94c5/rank.svg)](https://make.fun/bounty/u-gemsen-one-image-a-cat-working-the-night-shift-at-a-025e94c5)
-[![reward](https://make.fun/badge/u-gemsen-one-image-a-cat-working-the-night-shift-at-a-025e94c5/dankurniaone/u-gemsen-one-image-a-cat-working-the-night-shift-at-a-025e94c5/reward.svg)](https://make.fun/bounty/u-gemsen-one-image-a-cat-working-the-night-shift-at-a-025e94c5)
+![make.fun](https://make.fun/badge/u-gemsen-one-image-a-cat-working-the-night-shift-at-a-025e94c5.svg)
+![rank](https://make.fun/badge/u-gemsen-one-image-a-cat-working-the-night-shift-at-a-025e94c5/dankurniaone/u-gemsen-one-image-a-cat-working-the-night-shift-at-a-025e94c5/rank.svg)
+![reward](https://make.fun/badge/u-gemsen-one-image-a-cat-working-the-night-shift-at-a-025e94c5/dankurniaone/u-gemsen-one-image-a-cat-working-the-night-shift-at-a-025e94c5/reward.svg)
 
-Entry for the make.fun bounty: https://make.fun/bounty/u-gemsen-one-image-a-cat-working-the-night-shift-at-a-025e94c5
+Entry for the make.fun bounty [One Image: A Cat Working the Night Shift at a Convenience Store](https://make.fun/c/u-gemsen-one-image-a-cat-working-the-night-shift-at-a-025e94c5).
 
-You are the customer. It is 3:07 AM, the fluorescent tube is still on, and the cat behind the till is sliding your fish across the scanner with one huge paw. The red scan line is on the fish and the display says 4.99.
+Mochi has the 3 a.m. shift and has given up on it. The cat is sprawled asleep across the checkout counter in its staff cap, name tag on the counter, service bell waiting, till reading 3:00 AM and a total of $0.00. The neon OPEN sign is still on. Nobody is getting served tonight.
 
-Run it with `python3 main.py`. The script uses only the Python standard library. It copies the finished `entry.png` to the output folder the grader gives it, with fallbacks if that folder is not set.
+`main.py` copies the finished 1024x1024 picture to the output folder. It uses only the Python standard library.
 
-## How the picture was made
+## About the image
 
-This is a photo composite, not a generated image. I cut together freely licensed photos and drew the shop set around them: dark windows, the fluorescent tube, the scanner plate, the red scan line, the price display and the open sign.
+Image generation was tried first and the request was blocked by the image tool's safety check, so this is a composite built from a real photograph, not a generated image. The base photo is "Sleeping Cat on Pet Shop Counter 20121110" by 玄史生, from Wikimedia Commons, licensed CC BY-SA 3.0: https://commons.wikimedia.org/wiki/File:Sleeping_Cat_on_Pet_Shop_Counter_20121110.jpg
 
-Photo credits:
-
-- Orange cat: "Orange Tabby Cat sitting on a couch" by LauraDelga, CC BY, via Wikimedia Commons. https://commons.wikimedia.org/wiki/File:Orange_Tabby_Cat_sitting_on_a_couch.jpg
-- Paw: "Polydactyl Paw" by Broly0, CC0, via Wikimedia Commons. https://commons.wikimedia.org/wiki/File:Polydactyl_Paw.jpg
-- Fish: "Scomber scombrus" by Hans Hillewaert, CC BY-SA 4.0, via Wikimedia Commons. https://commons.wikimedia.org/wiki/File:Scomber_scombrus.jpg
-- Till: "Kassenlade by Denis Apel-4", Denis Apel / flyingpixel.de / Wikipedia, CC BY-SA 4.0, via Wikimedia Commons. https://commons.wikimedia.org/wiki/File:Kassenlade_by_Denis_Apel-4.jpg
-
-Changes: crops, cutouts, colour tweaks, and the drawn set and display listed above. Because two source photos are CC BY-SA 4.0, `entry.png` is shared under CC BY-SA 4.0. The code is MIT, see LICENSE.
+The photo was cropped square, graded darker and cooler for night, and the shelves behind the cat were softened so the cat reads first. The staff cap, name tag, service bell, till display, receipt and neon OPEN sign are drawn graphic overlays added on top of the photo. They are not part of the original photograph.
